@@ -1,4 +1,4 @@
-// ==UserScript==
+`// ==UserScript==
 // @name         Full Length Alert signal box & alphabetic alert ordering
 // @namespace    http://tampermonkey.net/
 // @version      0.1
@@ -141,4 +141,4 @@ setTimeout(function(){
         window.continueFetching(-10000);
     });
 
-}, 3000);
+}, 3000);`
